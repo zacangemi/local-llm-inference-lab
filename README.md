@@ -1,5 +1,7 @@
 # Local LLM Inference Lab
 
+[![Repository validation](https://github.com/zacangemi/local-llm-inference-lab/actions/workflows/validate-public-release.yml/badge.svg)](https://github.com/zacangemi/local-llm-inference-lab/actions/workflows/validate-public-release.yml)
+
 > Four serious open models. Two RTX 3090s. One question: how far can 48 GB of VRAM and 128 GB of system memory really go?
 
 **Go Big or Go Home, Part 3 — The Local Model Gauntlet**
